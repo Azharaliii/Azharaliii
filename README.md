@@ -2,7 +2,7 @@
 
 # I'm Azhar Ali
 
-### 🧠 Machine Learning &nbsp;•&nbsp; 📊 Data Science &nbsp;•&nbsp; 🏆 Kaggle
+
 
 *I don't just train models. I chase the leaderboard, learn from every submission, and ship what I build.*
 
